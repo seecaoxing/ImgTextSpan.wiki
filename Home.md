@@ -1,0 +1,4 @@
+Welcome to the ImgTextSpan wiki!
+此项目仿斗鱼Android端聊天室span
+网络图片动态加载urlimagespan
+图片文字背景混合imgtextspan
